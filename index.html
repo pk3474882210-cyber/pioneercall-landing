@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Idrees Performance Media — Pay‑Per‑Call Lead Partner</title>
+  <meta name="description" content="High‑intent inbound calls for US local services. Proven compliance, quality assurance, and scalable volumes for pay‑per‑call partners." />
+  <meta name="robots" content="index,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1020;
+      --bg-soft:#111735;
+      --card:#161d3f;
+      --text:#e8ecff;
+      --muted:#a8b1d1;
+      --brand:#6aa5ff;
+      --brand-2:#7ef2c7;
+      --accent:#f6c177;
+      --ok:#34d399;
+      --warn:#f59e0b;
+      --danger:#ef4444;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,var(--bg) 0%, #0d1530 100%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,16,32,.6);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06);z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo-badge{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:var(--shadow)}
+    .logo-badge svg{filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+    .menu{display:flex;gap:18px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.02);color:var(--text);transition:.2s ease;box-shadow:var(--shadow);font-weight:600}
+    .btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.06)}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));border:0;color:#0a0f20}
+    .btn.ghost{background:transparent;border-color:rgba(255,255,255,.15)}
+    .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:46px 0}
+    .hero-card{background:radial-gradient(1200px 500px at 20% 10%, rgba(122,171,255,.18), transparent 60%), var(--bg-soft);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+    .kpi{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:16px;text-align:center}
+    .kpi h3{margin:0;font-size:28px;letter-spacing:.2px}
+    .kpi p{margin:6px 0 0;color:var(--muted);font-size:13px}
+    h1{font-size:44px;line-height:1.08;margin:0 0 10px}
+    .lead{color:#d7defa;font-size:17px;line-height:1.55;margin:0 0 18px}
+    .grid{display:grid;gap:18px}
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+    .pill{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);padding:10px 12px;border-radius:999px;text-align:center;font-size:13px;color:#d8defa}
+    section{padding:48px 0}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;background:rgba(122,171,255,.18);border:1px solid rgba(122,171,255,.4);color:#bfe0ff;font-weight:600}
+    .list{display:grid;gap:8px;padding-left:18px}
+    .list li{margin-left:8px;color:#d9e0ff}
+    .muted{color:var(--muted)}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+    .footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:var(--muted);font-size:14px}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px}
+    .contact-card input, .contact-card textarea{width:100%;background:#0f1635;border:1px solid rgba(255,255,255,.12);border-radius:12px;color:var(--text);padding:12px 14px;font:inherit;outline:none}
+    .contact-card label{font-size:13px;color:#cbd5ff;margin-bottom:6px;display:block}
+    .contact-card .grid{grid-template-columns:1fr 1fr}
+    .contact-card button{width:100%}
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr}
+      .kpis{grid-template-columns:repeat(3,1fr)}
+      .three{grid-template-columns:1fr}
+      .two{grid-template-columns:1fr}
+      .trust{grid-template-columns:repeat(2,1fr)}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3l3.5 7h7l-5.7 4.1L20.3 21 12 16.8 3.7 21l3.5-6.9L1.5 10h7L12 3z" fill="white" opacity=".9"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Idrees Performance Media</strong><br>
+          <span class="muted" style="font-size:12px">Pay‑Per‑Call Lead Partner</span>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#services" class="btn ghost">Services</a>
+        <a href="#why" class="btn ghost">Why Us</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="badge">Pay‑Per‑Call Specialists</span>
+        <h1>High‑Intent Inbound Calls for US Local Services</h1>
+        <p class="lead">
+          We deliver compliant, high‑quality calls that convert. Proven volumes in
+          <strong>Auto Parts, Pest Control, HVAC, Plumbing, and Locksmith</strong> niches.
+          Transparent QA, TCPA‑safe traffic, and scalable budgets.
+        </p>
+        <div class="cta">
+          <a href="#contact" class="btn primary">Request Test Calls</a>
+          <a href="mailto:aadiahmad298.fp@gmail.com?subject=Pay-Per-Call%20Partnership%20Inquiry" class="btn">Email Us</a>
+        </div>
+        <div class="kpis">
+          <div class="kpi">
+            <h3>3–5 min+</h3>
+            <p>Avg. call duration on test</p>
+          </div>
+          <div class="kpi">
+            <h3>3,000–5,000</h3>
+            <p>Inbound calls / month capacity</p>
+          </div>
+          <div class="kpi">
+            <h3>95%+</h3>
+            <p>Compliance & QA pass rate</p>
+          </div>
+        </div>
+        <div class="trust">
+          <div class="pill">TCPA‑Safe Targeting</div>
+          <div class="pill">Call Recording & QA</div>
+          <div class="pill">Negative Keyword Controls</div>
+          <div class="pill">Geo & Hour Controls</div>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3 style="margin-top:0">Traffic & Targeting Controls</h3>
+          <ul class="list">
+            <li>Search Ads, Local SEO, Social & Marketplace funnels</li>
+            <li>State/ZIP targeting, device & hour scheduling</li>
+            <li>Pre‑IVR filtering & fraud checks to reduce misdials</li>
+            <li>Keyword whitelists/blacklists per campaign</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Compliance & QA</h3>
+          <ul class="list">
+            <li>TCPA‑aware creatives and opt‑in flows</li>
+            <li>Real‑time call recordings for auditing</li>
+            <li>Spam & bot mitigation, brand safety rules</li>
+            <li>Publisher guidelines enforced across sources</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Partner Fit</h3>
+          <ul class="list">
+            <li>US service verticals: Auto Parts, HVAC, Pest Control, Plumbing, Locksmith</li>
+            <li>Pay‑per‑call, duration‑based, or revenue‑share models</li>
+            <li>Capacity to scale after 7–14 day test window</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="two">
+        <div class="card">
+          <span class="badge">Industries We Serve</span>
+          <h3>Local Service Niches</h3>
+          <div class="three" style="margin-top:8px">
+            <div class="chip">Auto Parts</div>
+            <div class="chip">Pest Control</div>
+            <div class="chip">HVAC</div>
+            <div class="chip">Plumbing</div>
+            <div class="chip">Locksmith</div>
+            <div class="chip">Window Install</div>
+          </div>
+          <p class="muted" style="margin-top:12px">
+            Need another vertical? We can validate and source calls via controlled pilots.
+          </p>
+        </div>
+        <div class="card">
+          <span class="badge">How It Works</span>
+          <ol class="list">
+            <li><strong>Discovery:</strong> Targets, schedule, KPIs, and compliance rules.</li>
+            <li><strong>Test Window:</strong> 20–100 calls to optimize quality & routing.</li>
+            <li><strong>Scale:</strong> Increase daily caps with maintained QA thresholds.</li>
+            <li><strong>Reporting:</strong> Weekly performance snapshot with recordings.</li>
+          </ol>
+          <div class="cta">
+            <a href="#contact" class="btn primary">Start a Test</a>
+            <a href="#why" class="btn ghost">See Why Partners Choose Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="three">
+        <div class="card">
+          <h3>What Makes Us Different</h3>
+          <ul class="list">
+            <li>Intent‑first campaigns built on real buyer queries</li>
+            <li>Granular geo‑controls to match your routing</li>
+            <li>Rapid suppression of low‑quality sources</li>
+            <li>Dedicated optimization during business hours</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Performance Snapshot</h3>
+          <ul class="list">
+            <li>Average test call length: <strong>3–5+ minutes</strong></li>
+            <li>Conversion‑oriented call screening flows</li>
+            <li>Flexible caps: <strong>up to 5k calls/month</strong></li>
+            <li>SLA: pause under‑performing sources within 24 hours</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Testimonials</h3>
+          <p class="muted">“Consistent volume and transparent QA. Exactly what our buyers need.” — Agency Partner</p>
+          <p class="muted">“Solid compliance and quick optimization.” — Network Manager</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="two">
+        <div class="card contact-card">
+          <span class="badge">Contact</span>
+          <h3>Request Test Calls</h3>
+          <div class="grid">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" placeholder="Your name" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" placeholder="you@company.com" />
+            </div>
+          </div>
+          <div style="margin-top:10px">
+            <label for="msg">Message</label>
+            <textarea id="msg" rows="4" placeholder="Share your vertical, targets, and daily cap."></textarea>
+          </div>
+          <div style="margin-top:14px">
+            <button class="btn primary" id="sendBtn">Send Request</button>
+          </div>
+          <p class="muted" style="margin-top:10px;font-size:12px">
+            By submitting, you agree to be contacted about partnership opportunities.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Business Details</h3>
+          <ul class="list">
+            <li><strong>Company:</strong> Idrees Performance Media</li>
+            <li><strong>Email:</strong> aadiahmad298.fp@gmail.com</li>
+            <li><strong>Phone/WhatsApp:</strong> 03474882210</li>
+            <li><strong>Location:</strong> Lahore / Karachi — Remote</li>
+          </ul>
+          <p class="muted" style="margin-top:6px">
+            Replace placeholders with your details before sharing.
+          </p>
+          <div class="cta">
+            <a href="mailto:aadiahmad298.fp@gmail.com?subject=Pay-Per-Call%20Partnership%20Inquiry" class="btn">Quick Email</a>
+            <a href="#contact" class="btn ghost">Edit Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div>© <span id="year"></span> Idrees Performance Media — All rights reserved.</div>
+      <div class="muted">TCPA‑aware • Brand‑safe • Scalable</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('sendBtn').addEventListener('click', function(){
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('msg').value.trim();
+      const subject = encodeURIComponent('Test Calls Request — Pay‑Per‑Call');
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\n\nMessage:\n${msg}\n\n— Sent from Idrees Performance Media Landing`
+      );
+      window.location.href = `mailto:aadiahmad298.fp@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Idrees Performance Media",
+    "url": "https://example.com/",
+    "description": "High-intent inbound calls for US local service businesses. Pay-per-call partner with TCPA-aware compliance and scalable volume.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "email": "aadiahmad298.fp@gmail.com",
+      "telephone": "+92-000-0000000"
+    },
+    "sameAs": []
+  }
+  </script>
+</body>
+</html>
